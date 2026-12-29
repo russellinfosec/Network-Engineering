@@ -1,0 +1,22 @@
+# Secrets — never commit these
+.env
+*.key
+*.pem
+credentials*
+*password*
+# Lab / VM artefacts
+*.vdi
+*.vmdk
+*.ova
+# Packet captures may contain private data — review/redact before sharing
+*.pcap
+*.pcapng
+# Python
+__pycache__/
+.venv/
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+# Config backups with real credentials
+backups/private/
