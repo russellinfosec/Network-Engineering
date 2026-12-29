@@ -20,3 +20,36 @@ Thumbs.db
 .vscode/
 # Config backups with real credentials
 backups/private/
+
+# Additional local secrets and raw exports
+.env.*
+!.env.example
+*.pfx
+*.p12
+*.cap
+*.log
+*.bak
+*.tmp
+*.pkt.bak
+*.pka.bak
+*.vbox-prev
+*.vbox
+*.vhd
+*.vhdx
+*.qcow2
+*.sav
+*.iso
+*.ovf
+*.gns3project
+*.gns3a
+*.netmap
+**/project-files/
+**/snapshots/
+**/raw-captures/
+**/raw-configs/
+**/backups/raw/
+.pytest_cache/
+*.py[cod]
+venv/
+Desktop.ini
+# Keep reviewed Packet Tracer .pkt files and sanitized lab evidence trackable.
