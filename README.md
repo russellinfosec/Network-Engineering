@@ -1,8 +1,6 @@
 # Network Engineering Portfolio — Russell
 
-Hands-on labs built while studying for the CCNA, to develop the networking
-foundations needed for a first cybersecurity job: build it, break it, verify
-it, document it. The emphasis is on demonstrable skills — segmentation,
+A hands-on lab portfolio in development while studying CCNA fundamentals, focused on preparing for a first network engineering role: build, troubleshoot, verify and document. The emphasis is on demonstrable skills — segmentation,
 troubleshooting, DNS, packet analysis and automation — not just theory. Each project links to its own write-up with topology,
 configurations, verification tests, problems hit, and concepts learned.
 
@@ -20,7 +18,7 @@ configurations, verification tests, problems hit, and concepts learned.
 | 5 | [Packet Tracing — Follow a Packet End to End](05-packet-tracing-end-to-end/) | Packet Tracer Simulation mode, ARP, DHCP, DNS, HTTP | ⬜ Not started |
 | 6 | [Network Automation — Config Backup Bot](06-network-automation-config-backup/) | Python, Netmiko, GNS3 or Cisco DevNet sandbox, Git | ⬜ Not started |
 
-## Skills covered
+## Skills targeted
 Routing & switching · VLANs · OSPF · Troubleshooting · pfSense & segmentation ·
 DNS / Pi-hole · Wireshark packet analysis · ARP/DHCP/HTTP packet journey ·
 Python / Netmiko automation · Git
