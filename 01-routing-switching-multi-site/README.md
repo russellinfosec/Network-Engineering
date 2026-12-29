@@ -1,19 +1,34 @@
 # Routing & Switching — Multi-Site Office Network
 
-**Skill demonstrated:** _fill in when complete_
-**Status:** ⬜ Not started
+**Skill demonstrated:** VLAN segmentation, inter-VLAN routing and OSPF between two sites
+**Status:** 🔨 In progress
 **Tech:** Cisco Packet Tracer, VLANs, inter-VLAN routing, OSPF
 
 ## Objective
-_What I'm building and why it matters in a real network job._
+A two-site office network in Cisco Packet Tracer. Each site separates Staff
+(VLAN 10) from Guests (VLAN 20), routes between VLANs with router-on-a-stick,
+and connects to the other site using OSPF area 0.
+
+Why it matters for cybersecurity: segmentation is a core security control.
+You cannot defend a network you cannot segment, route and verify. This lab
+also directly supports CCNA routing and switching objectives.
 
 ## Topology
 _Diagram image or description goes here (save as `topology.png`)._
 
 ## IP addressing plan
-| Device | Interface | IP / mask | VLAN | Gateway |
-|--------|-----------|-----------|------|---------|
-|        |           |           |      |         |
+| Device | Interface / role | IP / mask | VLAN | Gateway |
+|--------|------------------|-----------|------|---------|
+| R1 (Site A) | G0/0.10 subinterface | 192.168.10.1/24 | 10 Staff | — |
+| R1 (Site A) | G0/0.20 subinterface | 192.168.20.1/24 | 20 Guest | — |
+| R1 (Site A) | G0/1 to R2 | 10.0.0.1/30 | WAN | — |
+| A-PC1 / A-PC2 | Staff PCs | 192.168.10.11–12/24 | 10 Staff | 192.168.10.1 |
+| A-PC3 / A-PC4 | Guest PCs | 192.168.20.11–12/24 | 20 Guest | 192.168.20.1 |
+| R2 (Site B) | G0/0.10 subinterface | 192.168.30.1/24 | 10 Staff | — |
+| R2 (Site B) | G0/0.20 subinterface | 192.168.40.1/24 | 20 Guest | — |
+| R2 (Site B) | G0/1 to R1 | 10.0.0.2/30 | WAN | — |
+| B-PC1 / B-PC2 | Staff PCs | 192.168.30.11–12/24 | 10 Staff | 192.168.30.1 |
+| B-PC3 / B-PC4 | Guest PCs | 192.168.40.11–12/24 | 20 Guest | 192.168.40.1 |
 
 ## Build checklist
 - [ ] Two sites, each with a router, switch and four PCs

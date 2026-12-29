@@ -1,7 +1,9 @@
 # Network Engineering Portfolio — Russell
 
-Hands-on labs built to learn network engineering by doing: build it, break it,
-verify it, document it. Each project links to its own write-up with topology,
+Hands-on labs built while studying for the CCNA, to develop the networking
+foundations needed for a first cybersecurity job: build it, break it, verify
+it, document it. The emphasis is on demonstrable skills — segmentation,
+troubleshooting, DNS, packet analysis and automation — not just theory. Each project links to its own write-up with topology,
 configurations, verification tests, problems hit, and concepts learned.
 
 > Status key: ⬜ Not started · 🔨 In progress · ✅ Complete (lab works,
@@ -11,7 +13,7 @@ configurations, verification tests, problems hit, and concepts learned.
 
 | # | Project | Tech | Status |
 |---|---------|------|--------|
-| 1 | [Routing & Switching — Multi-Site Office Network](01-routing-switching-multi-site/) | Cisco Packet Tracer, VLANs, inter-VLAN routing, OSPF | ⬜ Not started |
+| 1 | [Routing & Switching — Multi-Site Office Network](01-routing-switching-multi-site/) | Cisco Packet Tracer, VLANs, inter-VLAN routing, OSPF | 🔨 In progress |
 | 2 | [Network Troubleshooting — Break-and-Fix Lab](02-troubleshooting-break-and-fix/) | Packet Tracer, ping, traceroute, Cisco show commands | ⬜ Not started |
 | 3 | [VLAN & DNS — Segmented Home Lab + Own DNS](03-vlan-dns-segmented-home-lab/) | pfSense, VirtualBox, Pi-hole, nslookup | ⬜ Not started |
 | 4 | [Wireshark — Decode a Real Capture](04-wireshark-decode-a-capture/) | Wireshark, display filters | ⬜ Not started |
